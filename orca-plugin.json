@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "aquarium",
+  "publisher": "splaika",
+  "name": "Pixel Aquarium",
+  "version": "1.0.0",
+  "description": "A quiet pixel-art aquarium for the right sidebar. Fish, a jellyfish, a seahorse, a crab and an octopus live in it, a sea turtle and an orca pass through, and a treasure chest opens now and then. Click the water to drop food. Just scenery: it does not read your agents or files.",
+  "author": {
+    "name": "splaika",
+    "url": "https://github.com/splaika"
+  },
+  "repository": "https://github.com/splaika/orca-aquarium",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Pixel-art aquarium with an orca, a sea turtle, small fish, an octopus, seaweed and a closed treasure chest"
+  },
+  "screenshots": [
+    {
+      "path": "images/screenshot-sidebar.png",
+      "alt": "The aquarium drawn at three panel widths, side by side",
+      "caption": "The tank fits the width of the sidebar: 240, 360 and 520 px"
+    },
+    {
+      "path": "images/screenshot-feeding.png",
+      "alt": "Food pellets sinking in the water with small fish nearby",
+      "caption": "Click the water to drop food"
+    },
+    {
+      "path": "images/screenshot-chest.png",
+      "alt": "An open treasure chest full of gold, with bubbles, fish, a crab and an octopus",
+      "caption": "The treasure chest opens now and then"
+    }
+  ],
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "sandboxed-ui",
+  "pluginApi": 1,
+  "contributes": {
+    "panels": [
+      {
+        "id": "aquarium",
+        "title": "Pixel Aquarium",
+        "icon": "star",
+        "entry": "panel/index.html"
+      }
+    ]
+  },
+  "capabilities": []
+}
